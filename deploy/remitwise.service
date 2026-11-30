@@ -1,0 +1,22 @@
+# /etc/systemd/system/remitwise.service  (Web01 and Web02)
+# Keeps the Node app running, restarts it on crash and starts it on boot.
+
+[Unit]
+Description=RemitWise currency & remittance app
+After=network.target
+
+[Service]
+Type=simple
+User=ubuntu
+WorkingDirectory=/var/www/remitwise
+EnvironmentFile=/var/www/remitwise/.env
+ExecStart=/usr/bin/node server/index.js
+Restart=always
+RestartSec=3
+# Hardening
+NoNewPrivileges=true
+ProtectSystem=full
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
