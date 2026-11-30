@@ -8,11 +8,13 @@
 
 Hidden exchange-rate markups are one of the biggest costs in remittances. RemitWise makes them visible by comparing every quote with the real mid-market rate.
 
-| | |
-|---|---|
-| 🌐 **Live app (load balancer)** | http://LB01_IP_OR_DOMAIN (fill in) |
-| 🎬 **Demo video (≤ 2 min)** | https://youtu.be/YOUR_VIDEO (fill in) |
-| 🖥️ Web01 / Web02 | http://WEB01_IP · http://WEB02_IP |
+| Resource | Link or address |
+| --- | --- |
+| 🌐 **Live app (HAProxy load balancer)** | [Open RemitWise](http://100.90.110.55/) · Tailscale access required |
+| 🎬 **Demo video (≤ 2 min)** | [Watch on YouTube](https://youtu.be/Rv9mXu1txxo) |
+| 🖥️ **Web01** | [Direct backend](http://100.90.110.55:3000/) · Tailscale access required |
+| 🖥️ **Web02** | `remitwise-web02:3000` · Internal Docker address |
+| 🩺 **Load balancer health check** | [View health endpoint](http://100.90.110.55/api/health) · Refresh to see `web-01` and `web-02` alternate |
 
 ---
 
