@@ -10,7 +10,7 @@ Hidden exchange-rate markups are one of the biggest costs in remittances. RemitW
 
 | Resource | Link or address |
 | --- | --- |
-| 🌐 **Live app (HAProxy load balancer)** | [Open RemitWise](http://100.90.110.55/) · Tailscale access required |
+| 🌐 **Live app (HAProxy load balancer)** | [Open RemitWise](http://100.90.110.55/) · Tailscale 
 | 🎬 **Demo video (≤ 2 min)** | [Watch on YouTube](https://youtu.be/Rv9mXu1txxo) |
 | 🖥️ **Web01** | [Direct backend](http://100.90.110.55:3000/) · Tailscale access required |
 | 🖥️ **Web02** | `remitwise-web02:3000` · Internal Docker address |
